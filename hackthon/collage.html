@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>College Level Events | Nirvana 2.0</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {font-family: Arial, sans-serif;}
+    header {background: #2c3e50; color: #fff; padding: 1.5rem 0; text-align: center;}
+    header h1 {margin-bottom: 0.3rem;}
+    header p {margin-top: 0; font-size: 1.1rem;}
+    .event-card {transition: transform 0.3s; cursor: pointer;}
+    .event-card:hover {transform: scale(1.05);}
+    .event-section {padding: 4rem 0; border-top: 1px solid #ddd;}
+    .event-section h2 {margin-bottom: 1rem;}
+    .event-section img {max-width: 100%; height: auto; border-radius: 10px; margin-bottom: 1rem;}
+    .form-container {background: #f9f9f9; padding: 2rem; border-radius: 10px; box-shadow: 0 0 10px rgba(0,0,0,0.1);}
+    footer {background: #2c3e50; color: #fff; padding: 1rem; text-align: center;}
+    .nav-link {cursor: pointer;}
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>College Level Events</h1>
+    <p>Nirvana Tech Fest 2025</p>
+  </header>
+
+  <!-- College Events Cards -->
+  <section class="container py-5">
+    <div class="row g-4 text-center">
+      <div class="col-md-3">
+        <div class="card p-3 event-card shadow-sm" onclick="scrollToEvent('workshop')">
+          
+          <h5 class="mt-2">Workshop & Seminar</h5>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="card p-3 event-card shadow-sm" onclick="scrollToEvent('ctf')">
+          <h5 class="mt-2">Capture the Flag (CTF)</h5>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="card p-3 event-card shadow-sm" onclick="scrollToEvent('aws')">
+          <h5 class="mt-2">AWS Study Jam</h5>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="card p-3 event-card shadow-sm" onclick="scrollToEvent('hackathon')">
+          <h5 class="mt-2">Hackathon</h5>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Workshop & Seminar Section -->
+  <section id="workshop" class="event-section container">
+    <h2>Workshop & Seminar</h2>
+    <img src="img/sem.JPG" alt="Workshop Image">
+    <p>Learn new skills from industry experts through interactive workshops and seminars. Enhance your knowledge and network with peers.</p>
+    <p><b>Date:</b> DD/MM/YYYY | <b>Time:</b> HH:MM AM/PM | <b>Venue:</b> Auditorium / Online</p>
+    <h4>Rules & Eligibility</h4>
+    <ul>
+      <li>Open to all college students.</li>
+      <li>Participants must register beforehand.</li>
+      <li>Follow instructions provided by the workshop mentor.</li>
+    </ul>
+    <h4>Participation Form</h4>
+    <div class="form-container">
+      <form>
+        <input type="text" class="form-control mb-3" placeholder="Full Name" required>
+        <input type="email" class="form-control mb-3" placeholder="Email Address" required>
+        <input type="text" class="form-control mb-3" placeholder="College Name" required>
+        <textarea class="form-control mb-3" rows="3" placeholder="Any Questions / Comments"></textarea>
+        <button type="submit" class="btn btn-warning w-100">Submit</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Capture the Flag Section -->
+  <section id="ctf" class="event-section container">
+    <h2>Capture the Flag (CTF)</h2>
+    <img src="img/ctf.jpeg" alt="CTF Image">
+    <p>A cybersecurity competition where teams solve challenges and capture digital flags. Test your hacking and problem-solving skills.</p>
+    <p><b>Date:</b> DD/MM/YYYY | <b>Time:</b> HH:MM AM/PM | <b>Venue:</b> Lab / Online</p>
+    <h4>Rules & Eligibility</h4>
+    <ul>
+      <li>Open to college students and IT enthusiasts.</li>
+      <li>Teams of 2-4 members.</li>
+      <li>No malicious attacks outside the competition platform.</li>
+    </ul>
+    <h4>Participation Form</h4>
+    <div class="form-container">
+      <form>
+        <input type="text" class="form-control mb-3" placeholder="Full Name" required>
+        <input type="email" class="form-control mb-3" placeholder="Email Address" required>
+        <input type="text" class="form-control mb-3" placeholder="College Name" required>
+        <textarea class="form-control mb-3" rows="3" placeholder="Any Questions / Comments"></textarea>
+        <button type="submit" class="btn btn-warning w-100">Submit</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- AWS Study Jam Section -->
+  <section id="aws" class="event-section container">
+    <h2>AWS Study Jam</h2>
+    <img src="img/aws.jpeg" alt="AWS Image">
+    <p>Hands-on learning session for AWS cloud services. Participants will get practical experience and guided exercises.</p>
+    <p><b>Date:</b> DD/MM/YYYY | <b>Time:</b> HH:MM AM/PM | <b>Venue:</b> Lab / Online</p>
+    <h4>Rules & Eligibility</h4>
+    <ul>
+      <li>Open to college students with basic programming knowledge.</li>
+      <li>Bring your own laptop.</li>
+      <li>Follow instructor guidelines carefully.</li>
+    </ul>
+    <h4>Participation Form</h4>
+    <div class="form-container">
+      <form>
+        <input type="text" class="form-control mb-3" placeholder="Full Name" required>
+        <input type="email" class="form-control mb-3" placeholder="Email Address" required>
+        <input type="text" class="form-control mb-3" placeholder="College Name" required>
+        <textarea class="form-control mb-3" rows="3" placeholder="Any Questions / Comments"></textarea>
+        <button type="submit" class="btn btn-warning w-100">Submit</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Hackathon Section -->
+  <section id="hackathon" class="event-section container">
+    <h2>Hackathon</h2>
+    <img src="img/hack.JPG" alt="Hackathon Image">
+    <p>A 24-hour coding competition where teams develop innovative solutions. Test your creativity and technical skills.</p>
+    <p><b>Date:</b> DD/MM/YYYY | <b>Time:</b> HH:MM AM/PM | <b>Venue:</b> Lab / Online</p>
+    <h4>Rules & Eligibility</h4>
+    <ul>
+      <li>Teams of 2-5 students.</li>
+      <li>Original ideas only, no plagiarism.</li>
+      <li>Follow all competition rules strictly.</li>
+    </ul>
+    <h4>Participation Form</h4>
+    <div class="form-container">
+      <form>
+        <input type="text" class="form-control mb-3" placeholder="Full Name" required>
+        <input type="email" class="form-control mb-3" placeholder="Email Address" required>
+        <input type="text" class="form-control mb-3" placeholder="College Name" required>
+        <textarea class="form-control mb-3" rows="3" placeholder="Any Questions / Comments"></textarea>
+        <button type="submit" class="btn btn-warning w-100">Submit</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Nirvana Tech Fest. All Rights Reserved.</p>
+  </footer>
+
+  <script>
+    function scrollToEvent(id) {
+      document.getElementById(id).scrollIntoView({behavior: "smooth"});
+    }
+  </script>
+</body>
+</html>

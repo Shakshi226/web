@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Workshop</title>
+  <style>
+    /* General Styles */
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f5f5f5;
+    }
+
+    header {
+      background-color: #2c3e50;
+      color: white;
+      padding: 15px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 24px;
+    }
+
+    header nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 15px;
+      padding: 5px 10px;
+      border-radius: 5px;
+      transition: background 0.3s;
+    }
+
+    header nav a:hover,
+    header nav a.active {
+      background-color: #e67e22;
+    }
+
+    /* Hero Section */
+    .page-hero {
+      text-align: center;
+      padding: 60px 20px;
+      background: linear-gradient(to right, #9b59b6, #8e44ad);
+      color: white;
+    }
+
+    .page-hero h2 {
+      font-size: 28px;
+      margin-bottom: 10px;
+    }
+
+    .page-hero p {
+      font-size: 18px;
+    }
+
+    /* Slider Section */
+    .slider {
+      position: relative;
+      max-width: 800px;
+      margin: 40px auto;
+      overflow: hidden;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      background-color: #fff;
+    }
+
+    .slides {
+      display: flex;
+      transition: transform 0.5s ease-in-out;
+      width: 200%; /* 2 slides */
+    }
+
+    .slide {
+      min-width: 100%;
+      box-sizing: border-box;
+    }
+
+    .slide img {
+      width: 100%;
+      display: block;
+      border-radius: 15px;
+    }
+
+    /* Navigation Buttons */
+    .prev, .next {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background-color: rgba(0,0,0,0.5);
+      color: white;
+      border: none;
+      padding: 12px;
+      cursor: pointer;
+      border-radius: 50%;
+      font-size: 18px;
+      transition: background 0.3s;
+      text-decoration: none;
+    }
+
+    .prev:hover, .next:hover {
+      background-color: rgba(0,0,0,0.8);
+    }
+
+    .prev {
+      left: 15px;
+    }
+
+    .next {
+      right: 15px;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #2c3e50;
+      color: white;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Workshop</h1>
+    <nav>
+      <a href="school.html">Home</a>
+      <a href="science.html">Science</a>
+      <a href="coding.html">Coding</a>
+      <a href="workshop.html" class="active">Workshop</a>
+    </nav>
+  </header>
+
+  <section class="page-hero">
+    <h2>🎤 Interactive Workshop</h2>
+    <p>Learn new skills from experts in fun and engaging sessions.</p>
+  </section>
+
+  <section class="slider">
+    <div class="slides">
+      <div class="slide"><img src="img/workshop1.jpg" alt="Workshop 1"></div>
+      <div class="slide"><img src="img/workshop2.jpg" alt="Workshop 2"></div>
+    </div>
+  
+    <a class="prev" onclick="moveSlide(-1)">&#10094;</a>
+    <a class="next" onclick="moveSlide(1)">&#10095;</a>
+  </section>
+
+  <footer>
+    <p>© 2025 School Events | Workshop</p>
+  </footer>
+
+  <script>
+    // Slider functionality
+    let currentIndex = 0;
+    const slides = document.querySelectorAll('.slide');
+
+    function showSlide(index) {
+      const totalSlides = slides.length;
+      if (index >= totalSlides) currentIndex = 0;
+      if (index < 0) currentIndex = totalSlides - 1;
+      else currentIndex = index;
+
+      const slidesContainer = document.querySelector('.slides');
+      slidesContainer.style.transform = `translateX(-${currentIndex * 100}%)`;
+    }
+
+    function moveSlide(direction) {
+      showSlide(currentIndex + direction);
+    }
+
+    // Auto-slide every 3 seconds
+    setInterval(() => {
+      moveSlide(1);
+    }, 3000);
+  </script>
+</body>
+</html>
